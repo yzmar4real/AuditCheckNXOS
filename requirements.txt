@@ -1,0 +1,8 @@
+# Cisco pyATS/Genie Network Automation Framework
+# Pinned to secure versions (as of January 2025)
+
+# Core pyATS framework - Cisco's test automation platform
+pyats>=25.11
+
+# Genie library - Network device parsing and automation
+genie>=25.11
